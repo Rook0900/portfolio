@@ -444,7 +444,8 @@ section {
 
 /* 연락처 섹션 */
 .contact {
-    background: var(--background-alt);
+    background: var(--text-primary);
+    color: white;
 }
 
 .contact-content {
@@ -458,11 +459,11 @@ section {
     font-size: var(--font-2xl);
     font-weight: 600;
     margin-bottom: var(--spacing-4);
-    color: var(--text-primary);
+    color: white;
 }
 
 .contact-info p {
-    color: var(--text-secondary);
+    color: #cbd5e1;
     margin-bottom: var(--spacing-8);
     line-height: 1.7;
 }
@@ -476,11 +477,11 @@ section {
     align-items: center;
     gap: var(--spacing-3);
     margin-bottom: var(--spacing-4);
-    color: var(--text-secondary);
+    color: #cbd5e1;
 }
 
 .contact-item i {
-    color: var(--primary-color);
+    color: var(--accent-color);
     width: 20px;
 }
 
